@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://djezequielmartinez.net.ar/sitemap.xml
